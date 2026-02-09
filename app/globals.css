@@ -13,7 +13,7 @@
 
 @layer base {
   body {
-    background: linear-gradient(135deg, #0a0e27 0%, #1a1f3a 50%, #0f1729 100%);
+    background: linear-gradient(135deg, #0f0c29 0%, #302b63 50%, #24243e 100%);
     min-height: 100vh;
     color: hsl(var(--color-foreground));
     overflow-x: hidden;
@@ -47,26 +47,26 @@
   }
 
   .gradient-text {
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(135deg, #00d4ff 0%, #0099ff 50%, #7b2ff7 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
   }
 
   .gradient-primary {
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(135deg, #00d4ff 0%, #0099ff 50%, #7b2ff7 100%);
   }
 
   .gradient-accent {
-    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    background: linear-gradient(135deg, #ff6b6b 0%, #ee5a6f 50%, #c44569 100%);
   }
 
   .glow {
-    box-shadow: 0 0 20px rgba(102, 126, 234, 0.3);
+    box-shadow: 0 0 20px rgba(0, 212, 255, 0.4);
   }
 
   .glow-strong {
-    box-shadow: 0 0 40px rgba(102, 126, 234, 0.5);
+    box-shadow: 0 0 40px rgba(0, 212, 255, 0.6);
   }
 
   .text-shadow {
@@ -91,19 +91,19 @@
     height: 500px;
     border-radius: 50%;
     filter: blur(100px);
-    opacity: 0.15;
+    opacity: 0.2;
     animation: float 20s infinite ease-in-out;
   }
 
   .bg-animated::before {
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(135deg, #00d4ff 0%, #0099ff 50%, #7b2ff7 100%);
     top: -200px;
     left: -200px;
     animation-delay: 0s;
   }
 
   .bg-animated::after {
-    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    background: linear-gradient(135deg, #ff6b6b 0%, #ee5a6f 50%, #c44569 100%);
     bottom: -200px;
     right: -200px;
     animation-delay: 10s;
@@ -135,10 +135,10 @@
 }
 
 ::-webkit-scrollbar-thumb {
-  background: rgba(102, 126, 234, 0.5);
+  background: rgba(0, 212, 255, 0.5);
   border-radius: 5px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(102, 126, 234, 0.7);
+  background: rgba(0, 212, 255, 0.7);
 }
