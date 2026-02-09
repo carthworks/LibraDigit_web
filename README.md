@@ -1,36 +1,167 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# LibraDigit AI - Modern Fintech Landing Page
 
-## Getting Started
+A stunning, modern landing page built with **Next.js 16**, **TypeScript**, and **Tailwind CSS** featuring glassmorphism design, frosted glass cards, and premium fintech aesthetics.
 
-First, run the development server:
+## 🎨 Design Features
+
+- **Glassmorphism UI**: Frosted glass cards with backdrop blur effects
+- **Dark Gradient Background**: Animated gradient background with floating orbs
+- **High Contrast Typography**: Clean, readable text with gradient accents
+- **Smooth Animations**: Micro-interactions and hover effects throughout
+- **Responsive Design**: Fully optimized for all screen sizes
+- **Premium Aesthetics**: Modern fintech-inspired design language
+
+## 🚀 Quick Start
+
+### Prerequisites
+
+- Node.js 18+ installed
+- npm or yarn package manager
+
+### Installation
+
+1. **Navigate to the project directory**:
+   ```bash
+   cd landing-page
+   ```
+
+2. **Install dependencies**:
+   ```bash
+   npm install
+   ```
+
+3. **Run the development server**:
+   ```bash
+   npm run dev
+   ```
+
+4. **Open your browser** and navigate to:
+   ```
+   http://localhost:3005
+   ```
+
+### Build for Production
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm run build
+npm start
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 📁 Project Structure
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```
+landing-page/
+├── app/
+│   ├── page.tsx          # Main landing page component
+│   ├── layout.tsx        # Root layout with metadata
+│   └── globals.css       # Global styles with glassmorphism utilities
+├── public/
+│   └── images/           # Project images
+│       ├── libraDigitAI.png
+│       ├── digiLibraA!_infographic.png
+│       ├── welcome_screen.png
+│       └── libradigit_ai_poster2.png
+└── package.json
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🎯 Key Sections
 
-## Learn More
+1. **Hero Section**: Eye-catching introduction with CTA buttons
+2. **Stats Section**: Key metrics in glassmorphic cards
+3. **Features Section**: 6 feature cards with icons and descriptions
+4. **Solutions Section**: Industry-specific use cases with images
+5. **Pricing Section**: 3-tier pricing with highlighted popular plan
+6. **Testimonials**: Customer reviews with ratings
+7. **CTA Section**: Final call-to-action with gradient background
+8. **Footer**: Complete footer with links and branding
 
-To learn more about Next.js, take a look at the following resources:
+## 🛠️ Technologies Used
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- **Next.js 16**: React framework with App Router
+- **TypeScript**: Type-safe development
+- **Tailwind CSS 4**: Utility-first CSS framework
+- **Lucide React**: Beautiful icon library
+- **Inter Font**: Modern, clean typography
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🎨 Glassmorphism Utilities
 
-## Deploy on Vercel
+Custom Tailwind utilities available:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- `.glass`: Basic frosted glass effect
+- `.glass-strong`: Enhanced glass with more blur
+- `.glass-card`: Subtle glass for cards
+- `.gradient-text`: Gradient text effect
+- `.gradient-primary`: Primary gradient background
+- `.gradient-accent`: Accent gradient background
+- `.glow`: Subtle glow effect
+- `.glow-strong`: Enhanced glow effect
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 📝 Customization
+
+### Colors
+
+Edit the CSS variables in `app/globals.css`:
+
+```css
+:root {
+  --background: 220 30% 5%;
+  --foreground: 210 40% 98%;
+  --primary: 217 91% 60%;
+  /* ... */
+}
+```
+
+### Content
+
+All content is in `app/page.tsx`. Simply edit the text, images, and structure as needed.
+
+### Images
+
+Replace images in `public/images/` with your own assets.
+
+## 🌟 Features Implemented
+
+- ✅ Glassmorphism design system
+- ✅ Animated gradient background
+- ✅ Responsive navigation with logo
+- ✅ Hero section with floating stats
+- ✅ Feature cards with hover effects
+- ✅ Pricing tiers with popular badge
+- ✅ Testimonials with star ratings
+- ✅ SEO-optimized metadata
+- ✅ Custom scrollbar styling
+- ✅ Smooth scroll behavior
+- ✅ Premium micro-animations
+
+## 📱 Responsive Breakpoints
+
+- Mobile: < 768px
+- Tablet: 768px - 1024px
+- Desktop: > 1024px
+
+## 🔧 Troubleshooting
+
+### Port Already in Use
+
+If port 3005 is in use, edit `package.json`:
+
+```json
+"dev": "next dev -p 3006"
+```
+
+### Images Not Loading
+
+Ensure images are in `public/images/` directory and paths match in `page.tsx`.
+
+## 📄 License
+
+MIT License - feel free to use this template for your projects!
+
+## 🤝 Credits
+
+Built with ❤️ for LibraDigit AI
+Design inspired by modern fintech applications
+
+---
+
+**Need help?** Check the Next.js documentation: https://nextjs.org/docs
